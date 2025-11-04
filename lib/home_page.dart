@@ -17,6 +17,7 @@ class HomePage extends StatelessWidget {
             fontWeight: FontWeight.bold,
           ),
         ),
+        elevation: 8,
       ),
       body: Center(
         child: SingleChildScrollView(
